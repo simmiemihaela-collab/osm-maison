@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>OSM MAISON | Colecții</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body { font-family: 'Times New Roman', serif; margin: 0; text-align: center; background: #fff; }
+        
+        /* Containerul principal pentru colectie */
+        .collection-grid { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            gap: 40px; 
+            max-width: 1200px; 
+            margin: 60px auto; 
+        }
+
+        /* Stil pentru fiecare produs din grila */
+        .product-card { 
+            width: 450px; /* Dimensiune fixa pentru uniformitate */
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        /* Fortarea imaginilor la aceeasi dimensiune */
+        .product-image-wrapper {
+            width: 100%;
+            height: 600px; /* Inaltime fixa pentru toate pozele */
+            background-color: #f6f6f6;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .product-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Aceasta comanda taie egal marginile pozelor ca sa arate la fel */
+        }
+
+        /* Butonul Plus */
+        .plus-btn {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background: #fff;
+            border-radius: 50%;
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: #000;
+            font-size: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .product-info h3 { 
+            font-size: 16px; 
+            letter-spacing: 3px; 
+            text-transform: uppercase; 
+            margin: 20px 0 10px 0; 
+            font-weight: normal;
+        }
+
+        .product-info p { font-size: 14px; color: #555; margin: 0; }
+
+        /* Stil special pentru al treilea produs (cel de dedesubt) */
+        .full-width-card { width: 450px; margin: 0 auto; }
+    </style>
+</head>
+<body>
+
+    <div class="header-top">
+        <div class="logo"><img src="img/logo.png" alt="OSM"></div>
+        <div class="brand-name">OSM MAISON</div>
+    </div>
+
+    <nav>
+        <a href="index.html">Acasă</a>
+        <a href="colectii.html" class="active">Colecții</a>
+        <a href="tinute.html">Ținute</a>
+        <a href="accesorii.html">Accesorii</a>
+        <a href="despre.html">Povestea</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="collection-grid">
+        <div class="product-card">
+            <div class="product-image-wrapper">
+                <a href="detaliu-costum-1.html"><img src="img/c1.jpg" alt="Tailored Ivory Blazer"></a>
+                <a href="detaliu-costum-1.html" class="plus-btn">+</a>
+            </div>
+            <div class="product-info">
+                <h3>Tailored Ivory Blazer</h3>
+                <p>1.850,00 RON</p>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image-wrapper">
+                <a href="detaliu-costum-2.html"><img src="img/c2.jpg" alt="Urban Luxe Suit"></a>
+                <a href="detaliu-costum-2.html" class="plus-btn">+</a>
+            </div>
+            <div class="product-info">
+                <h3>Urban Luxe Suit</h3>
+                <p>2.100,00 RON</p>
+            </div>
+        </div>
+
+        <div class="product-card full-width-card">
+            <div class="product-image-wrapper">
+                <a href="detaliu-costum-3.html"><img src="img/c3.jpg" alt="Minimalist Day Set"></a>
+                <a href="detaliu-costum-3.html" class="plus-btn">+</a>
+            </div>
+            <div class="product-info">
+                <h3>Minimalist Day Set</h3>
+                <p>1.600,00 RON</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>© COPYRIGHT OIEGAS SIMINA EF1 2025-2026</footer>
+
+</body>
+</html>

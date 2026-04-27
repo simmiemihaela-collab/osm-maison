@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSM MAISON | Galerie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body { font-family: 'Times New Roman', serif; margin: 0; text-align: center; background-color: #fff; }
+        
+        /* Header & Navigare */
+        header { padding: 40px 0 20px 0; }
+        .logo img { width: 80px; margin-bottom: 10px; }
+        .brand-name { font-size: 28px; letter-spacing: 5px; text-transform: uppercase; }
+        nav { border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 15px 0; margin-bottom: 60px; }
+        nav a { text-decoration: none; color: #000; margin: 0 15px; text-transform: uppercase; font-size: 12px; letter-spacing: 2px; }
+
+        /* Grid Galerie */
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 coloane pe rand */
+            gap: 20px;
+            padding: 0 20px 80px 20px;
+        }
+
+        .gallery-item {
+            height: 500px;
+            overflow: hidden;
+            cursor: pointer;
+            background-color: #f6f6f6;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s ease;
+        }
+
+        .gallery-item:hover img { transform: scale(1.05); }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(255, 255, 255, 0.98);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 85vh;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .close-lightbox {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 40px;
+            cursor: pointer;
+            color: #000;
+        }
+
+        footer { padding: 40px 0; font-size: 11px; letter-spacing: 2px; color: #999; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><img src="img/logo.png" alt="OSM MAISON"></div>
+        <div class="brand-name">OSM MAISON</div>
+    </header>
+
+    <nav>
+        <a href="index.html">Acasă</a>
+        <a href="colectii.html">Colecții</a>
+        <a href="tinute.html">Ținute de Gală</a>
+        <a href="accesorii.html">Accesorii</a>
+        <a href="galerie.html" style="font-weight: bold;">Galerie</a>
+        <a href="despre.html">Povestea</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h1 style="letter-spacing: 4px; text-transform: uppercase; font-size: 22px;">Momente OSM</h1>
+    <p style="font-style: italic; color: #777; margin-bottom: 50px;">Clientele noastre purtând creațiile atelierului</p>
+
+    <div class="gallery-container">
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="img/clienta1.jpg" alt="Clienta 1">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="img/clienta2.jpg" alt="Clienta 2">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="img/clienta3.jpg" alt="Clienta 3">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="img/clienta4.jpg" alt="Clienta 4">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="img/clienta5.jpg" alt="Clienta 5">
+        </div>
+        <div class="gallery-item" onclick="openLightbox(this)">
+            <img src="img/clienta6.jpg" alt="Clienta 6">
+        </div>
+    </div>
+
+    <div id="lightboxOverlay" class="lightbox" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img id="lightboxImg" src="">
+    </div>
+
+    <footer>© COPYRIGHT OIEGAS SIMINA EF1 2025-2026</footer>
+
+    <script>
+        function openLightbox(element) {
+            const fullImg = element.querySelector('img').src;
+            document.getElementById('lightboxImg').src = fullImg;
+            document.getElementById('lightboxOverlay').style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightboxOverlay').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>

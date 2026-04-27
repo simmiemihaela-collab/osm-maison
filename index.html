@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSM MAISON | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Stiluri pentru Meniul Lateral */
+        .side-menu {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            z-index: 2000;
+            top: 0;
+            left: 0;
+            background-color: #fff;
+            overflow-x: hidden;
+            transition: 0.5s;
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+            box-shadow: 2px 0 15px rgba(0,0,0,0.05);
+        }
+
+        .menu-header {
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 18px;
+            letter-spacing: 3px;
+            border-bottom: 1px solid #f2f2f2;
+        }
+
+        .close-btn { font-size: 30px; cursor: pointer; }
+
+        .menu-items { padding: 20px 0; flex-grow: 1; }
+
+        .menu-item {
+            padding: 15px 30px;
+            font-size: 13px;
+            letter-spacing: 2px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #f9f9f9;
+            text-decoration: none;
+            color: #000;
+            text-transform: uppercase;
+        }
+
+        .plus { font-size: 18px; color: #999; }
+
+        .menu-footer {
+            background-color: #fbf9f6;
+            padding: 30px;
+        }
+
+        .menu-footer a {
+            display: block;
+            text-decoration: none;
+            color: #000;
+            font-size: 13px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        /* Butonul de declanșare */
+        .menu-trigger {
+            cursor: pointer;
+            letter-spacing: 2px;
+            font-size: 14px;
+            padding: 20px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="sideMenu" class="side-menu">
+    <div class="menu-header">
+        <span>MENU</span>
+        <span class="close-btn" onclick="toggleMenu()">&times;</span>
+    </div>
+    <div class="menu-items">
+        <a href="index.html" class="menu-item">Acasă <span class="plus">+</span></a>
+        <a href="colectii.html" class="menu-item">Colecții <span class="plus">+</span></a>
+        <a href="tinute.html" class="menu-item">Ținute de Gală <span class="plus">+</span></a>
+        <a href="accesorii.html" class="menu-item">Accesorii <span class="plus">+</span></a>
+        <a href="galerie.html" class="menu-item">Galerie <span class="plus">+</span></a>
+        <a href="despre.html" class="menu-item">Povestea Noastră <span class="plus">+</span></a>
+    </div>
+    <div class="menu-footer">
+        <a href="contact.html">Find a store</a>
+        <a href="#">Account</a>
+        <a href="contact.html">Contact us</a>
+    </div>
+</div>
+
+<div class="header-top" style="text-align: center;">
+    <div class="logo"><img src="img/logo.png" alt="OSM" style="width: 80px;"></div>
+    <div class="brand-name">OSM MAISON</div>
+</div>
+
+<div class="slogan" style="margin-top: 20px; text-align: center;">Eleganță definită prin simplitate</div>
+
+<nav style="display: flex; align-items: center; justify-content: center; position: relative; border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 15px 0;">
+    
+    <div class="menu-trigger" onclick="toggleMenu()" style="position: absolute; left: 20px; cursor: pointer; letter-spacing: 2px; font-size: 12px; text-transform: uppercase;">
+        MENU &#9776;
+    </div>
+
+    <div style="display: flex; justify-content: center;">
+        <a href="index.html" style="margin: 0 15px; text-decoration: none; color: #000; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Acasă</a>
+        <a href="colectii.html" style="margin: 0 15px; text-decoration: none; color: #000; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Colecții</a>
+        <a href="tinute.html" style="margin: 0 15px; text-decoration: none; color: #000; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Ținute</a>
+        <a href="accesorii.html" style="margin: 0 15px; text-decoration: none; color: #000; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Accesorii</a>
+        <a href="galerie.html" style="margin: 0 15px; text-decoration: none; color: #000; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Galerie</a>
+        <a href="despre.html" style="margin: 0 15px; text-decoration: none; color: #000; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Povestea</a>
+        <a href="contact.html" style="margin: 0 15px; text-decoration: none; color: #000; text-transform: uppercase; font-size: 12px; letter-spacing: 2px;">Contact</a>
+    </div>
+</nav>
+
+    <div class="hero">
+        <img src="img/banner.jpg" alt="OSM Full Width">
+    </div>
+
+    <div class="content">
+        <h2 style="font-weight: normal; letter-spacing: 3px; margin-top: 50px;">Bine ați venit în universul nostru</h2>
+        <p style="color: #666; font-style: italic;">Descoperiți luxul autentic creat special pentru dumneavoastră în Baia Mare.</p>
+    </div>
+
+    <footer>© Copyright Oiegas Simina EF1 2025-2026</footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("sideMenu");
+            if (menu.style.width === "350px") {
+                menu.style.width = "0";
+            } else {
+                menu.style.width = "350px";
+            }
+        }
+    </script>
+</body>
+</html>

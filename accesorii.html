@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSM MAISON | Accesorii</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body { font-family: 'Times New Roman', serif; margin: 0; text-align: center; background-color: #fff; }
+        
+        /* Header & Logo */
+        .header-top { padding: 30px 0; }
+        .logo img { width: 60px; margin-bottom: 10px; }
+        .brand-name { font-size: 24px; letter-spacing: 5px; text-transform: uppercase; font-weight: normal; }
+
+        /* Navigare */
+        nav { margin: 20px 0 60px 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 15px 0; }
+        nav a { text-decoration: none; color: #000; margin: 0 20px; text-transform: uppercase; font-size: 13px; letter-spacing: 2px; }
+        nav a.active { font-weight: bold; }
+
+        /* Grid Produse */
+        .accessories-container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        .top-row { display: flex; justify-content: center; gap: 40px; margin-bottom: 60px; }
+        .bottom-row { display: flex; justify-content: center; margin-bottom: 80px; }
+
+        .accessory-card { width: 400px; text-align: center; }
+
+        .image-wrapper { 
+            width: 100%; 
+            height: 550px; 
+            background-color: #f6f6f6; 
+            overflow: hidden; 
+            position: relative; 
+        }
+
+        .image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* Butonul Plus */
+        .plus-button { 
+            position: absolute; 
+            bottom: 20px; 
+            right: 20px; 
+            background: #fff; 
+            border-radius: 50%; 
+            width: 40px; 
+            height: 40px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            text-decoration: none; 
+            color: #000; 
+            font-size: 24px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .plus-button:hover { transform: scale(1.1); }
+
+        /* Info Produs Centrat */
+        .accessory-info { margin-top: 25px; }
+        .accessory-info h3 { 
+            font-size: 16px; 
+            letter-spacing: 3px; 
+            text-transform: uppercase; 
+            font-weight: normal; 
+            margin-bottom: 8px; 
+        }
+        .accessory-info p { font-size: 15px; color: #000; margin: 0; }
+
+        footer { padding: 40px 0; font-size: 12px; letter-spacing: 1px; color: #888; border-top: 1px solid #eee; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <div class="header-top">
+        <div class="logo"><img src="img/logo.png" alt="OSM"></div>
+        <div class="brand-name">OSM MAISON</div>
+    </div>
+
+    <nav>
+        <a href="index.html">Acasă</a>
+        <a href="colectii.html">Colecții</a>
+        <a href="tinute.html">Ținute</a>
+        <a href="accesorii.html" class="active">Accesorii</a>
+        <a href="despre.html">Povestea</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="accessories-container">
+        <div class="top-row">
+            <div class="accessory-card">
+                <div class="image-wrapper">
+                    <img src="img/parfum.jpg" alt="Essence de Maison">
+                    <a href="detaliu-parfum.html" class="plus-button">+</a>
+                </div>
+                <div class="accessory-info">
+                    <h3>Essence de Maison</h3>
+                    <p>850,00 RON</p>
+                </div>
+            </div>
+
+            <div class="accessory-card">
+                <div class="image-wrapper">
+                    <img src="img/geanta.jpg" alt="Minimalist Leather Bag">
+                    <a href="detaliu-geanta.html" class="plus-button">+</a>
+                </div>
+                <div class="accessory-info">
+                    <h3>Minimalist Leather Bag</h3>
+                    <p>2.400,00 RON</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-row">
+            <div class="accessory-card">
+                <div class="image-wrapper">
+                    <img src="img/colier.jpg" alt="Colier Gold & Diamonds">
+                    <a href="detaliu-colier.html" class="plus-button">+</a>
+                </div>
+                <div class="accessory-info">
+                    <h3>Colier "Gold & Diamonds"</h3>
+                    <p>12.500,00 RON</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>© COPYRIGHT OIEGAS SIMINA EF1 2025-2026</footer>
+
+</body>
+</html>
